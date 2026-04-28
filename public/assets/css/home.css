@@ -1,0 +1,112 @@
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+.content {
+  /* Si quieres que los títulos dentro de la tarjeta sean más gruesos */
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700; 
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-style: italic;
+  color: #777;
+  font-size: 0.9rem;
+  width: 98%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.separador-home {
+    height: 30px;
+}
+
+
+.icon-home {
+    height: 20px;
+}
+
+.content{
+    background-image: url(../imagen-bievenida.png);
+}
+
+.main-wrapper {
+  display: grid;
+  /* Creamos 3 columnas: los lados ocupan el espacio sobrante (1fr) 
+     y el centro se ajusta al contenido (auto) o un ancho fijo */
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-rows: 1fr auto 1fr;
+  height: 100vh; /* Para que ocupe toda la pantalla */
+  background-color: #95a78d; /* El verde de tu fondo */
+}
+
+.content {
+  grid-area: 2 / 2 / 3 / 3;
+  
+  /* Estilos de la tarjeta blanca */
+  background-image: url(../imagen-bievenida.png);
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px; /* Esquinas redondeadas como el wireframe */
+  
+  min-width: 800px; /* Ajusta según necesites */
+  min-height: 500px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 40px;
+  margin: 0 50px; /* Espacio a los lados para que no toque el borde de la pantalla */  
+}
+
+.content-inner {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  margin-right: auto;
+}
+
+.btn-home{
+    background-color: #95a78d;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    text-align:end;
+    margin: 0 10px;
+}
+
+.btn-home:hover {
+    background-color: #7a8c6e;
+    transition: background-color 0.3s ease;
+}
+
+.btns-home {
+    display: flex;
+    gap: 50px; /* Espacio entre los botones */
+    justify-content: center;
+    padding: 40px;
+}

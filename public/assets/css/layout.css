@@ -1,0 +1,42 @@
+/* estilos.css */
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Contenedor principal que une sidebar + contenido */
+.main-wrapper {
+    display: flex;
+    /* Mantiene la barra al lado del contenido */
+    min-height: 100vh;
+
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    /* Asegura que la barra lateral ocupe toda la altura de la pantalla */
+    position: fixed;
+    /* Fija la barra lateral para que no se mueva al hacer scroll */
+    top: 0;
+    /* Pega al borde superior */
+    left: 0;
+    /* Pega al borde izquierdo */
+    flex:1;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px 0;
+}
+
+.content {
+    flex: 2;
+    /* El contenido toma el resto de la pantalla */
+    margin-left: 350px;
+}
